@@ -35,6 +35,20 @@ someFunctions.forEach(call)
 ```
 
 
+## `callOnce` ##
+
+Use `callOnce` when a callback might be called repeatedly but its work should only happen once.
+
+```swift
+let initializeOnce = callOnce {
+    print("Initializing…")
+}
+
+initializeOnce() // Prints "Initializing…"
+initializeOnce() // Does nothing
+```
+
+
 ## `curry` ##
 
 Converts a non-currying function into a currying function.
